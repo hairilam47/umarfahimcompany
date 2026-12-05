@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Umar Fahim & Co."
+description = "A professional website for Umar Fahim & Co., a legal practice based in Ayer Keroh, Melaka, Malaysia. It introduces the firm and its partners, explains legal services, and helps prospective clients contact the office."
+version = "1.0.0"
+id = "artifacts/umar-fahim-law"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18119
+
+[services.development]
+run = "pnpm --filter @workspace/umar-fahim-law run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/umar-fahim-law", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/umar-fahim-law/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18119"
+BASE_PATH = "/"

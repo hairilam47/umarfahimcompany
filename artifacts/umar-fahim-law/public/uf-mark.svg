@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#202c3b"/>
+  <path d="M0 485h1200" stroke="#536072" stroke-width="1"/>
+  <path d="M88 90h66v225c0 77 34 119 108 119s108-42 108-119V90h66v225c0 119-68 187-174 187S88 434 88 315V90Z" fill="#d2b77e"/>
+  <path d="M75 66h379" stroke="#f8f6f0" stroke-width="8"/>
+  <text x="515" y="275" fill="#f8f6f0" font-family="Georgia,serif" font-size="66">UMAR FAHIM &amp; CO.</text>
+  <text x="520" y="334" fill="#d2b77e" font-family="Arial,sans-serif" font-size="23" letter-spacing="7">ADVOCATES &amp; SOLICITORS</text>
+  <text x="520" y="405" fill="#d9d9d3" font-family="Arial,sans-serif" font-size="21" letter-spacing="3">AYER KEROH · MELAKA · MALAYSIA</text>
+</svg>

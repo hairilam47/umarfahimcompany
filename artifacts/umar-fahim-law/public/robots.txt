@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://umarfahimandcompany.com/sitemap.xml
