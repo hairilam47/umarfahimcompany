@@ -75,12 +75,11 @@ function App() {
             <p className="hero-copy fade-up delay-2">Based in Melaka, Umar Fahim &amp; Co. provides clear legal guidance to individuals and businesses across Malaysia.</p>
             <a className="button button-gold fade-up delay-2" href="#practice">Explore our practice <ArrowRight size={16} /></a>
           </div>
-          <div className="hero-index"><span>01</span> / 05</div>
         </section>
 
         <section className="intro-section section-pad" id="firm" aria-labelledby="firm-title">
           <div className="container intro-grid">
-            <div className="section-label"><span>01</span><span className="label-rule" /> The firm</div>
+            <div className="section-label"><span className="label-rule" /> The firm</div>
             <div className="intro-body">
               <h2 className="serif" id="firm-title">Based in Melaka.<br /><em>Serving clients across Malaysia.</em></h2>
               <div className="intro-lower">
@@ -109,7 +108,7 @@ function App() {
               />
             </div>
             <div className="solutions-copy">
-              <div className="section-label"><span>02</span><span className="label-rule" /> What we deliver</div>
+              <div className="section-label"><span className="label-rule" /> What we deliver</div>
               <h2 className="serif" id="solutions-title">Expert Individual &amp; Corporate <em>Legal Solutions</em></h2>
               <p>At Umar Fahim &amp; Co., we pride ourselves on being a trusted and reliable legal partner for individuals, businesses, and financial institutions in our community. With deep roots in the local area, we understand the unique challenges and needs of our clients, and we are committed to delivering personalized, results-driven legal solutions. Whether you’re a local startup or a multinational corporation, Umar Fahim &amp; Co. is here to support your legal needs with professionalism and expertise.</p>
             </div>
@@ -120,7 +119,7 @@ function App() {
           <div className="container">
             <div className="section-head">
               <div>
-                <div className="section-label"><span>03</span><span className="label-rule" /> Areas of practice</div>
+                <div className="section-label"><span className="label-rule" /> Areas of practice</div>
                 <h2 className="serif" id="practice-title">Legal guidance,<br /><em>where you need it.</em></h2>
               </div>
               <p className="section-intro">We advise individuals and businesses throughout Malaysia across a range of legal matters.</p>
@@ -142,7 +141,7 @@ function App() {
           <div className="container">
             <div className="partners-heading">
               <div>
-                <div className="section-label"><span>04</span><span className="label-rule" /> The people</div>
+                <div className="section-label"><span className="label-rule" /> The people</div>
                 <h2 className="serif" id="partners-title">Meet Your <em>Legal Expert</em></h2>
               </div>
               <p>Three partners at Umar Fahim &amp; Co., based in Ayer Keroh, Melaka.</p>
@@ -185,7 +184,7 @@ function App() {
         <section className="contact-section section-pad" id="contact" aria-labelledby="contact-title">
           <div className="container contact-grid">
             <div className="contact-lead">
-              <div className="section-label"><span>05</span><span className="label-rule" /> Get in touch</div>
+              <div className="section-label"><span className="label-rule" /> Get in touch</div>
               <h2 className="serif" id="contact-title">Start with<br /><em>a conversation.</em></h2>
               <p>Contact our office in Melaka to discuss where to begin.</p>
               <a className="button button-dark" href="tel:+6068526837"><Phone size={16} /> Call our office <ArrowUpRight size={15} /></a>

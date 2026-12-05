@@ -68,12 +68,10 @@
 .site-shell .button-gold { color: #171d20; background: var(--night-brass-light); }
 .site-shell .button-gold:hover { background: #ead8ad; }
 .site-shell .hero-scroll { color: #d4d0c6; }
-.site-shell .hero-scroll svg,
-.site-shell .hero-index span { color: var(--night-brass-light); }
+.site-shell .hero-scroll svg { color: var(--night-brass-light); }
 
 .site-shell .intro-section { background: #182229; }
 .site-shell .section-label { color: #aaa99f; }
-.site-shell .section-label > span:first-child { color: var(--night-brass-light); }
 .site-shell .label-rule { background: var(--night-brass); }
 .site-shell .intro-body h2,
 .site-shell .section-head h2,
@@ -164,7 +162,6 @@
 
 .site-shell .contact-section { background: #e5dfd2; color: #1a2328; }
 .site-shell .contact-section .section-label { color: #625f56; }
-.site-shell .contact-section .section-label > span:first-child { color: #937947; }
 .site-shell .contact-section .label-rule { background: #a88d59; }
 .site-shell .contact-lead h2 { color: #172128; }
 .site-shell .contact-lead h2 em { color: #967a49; }
