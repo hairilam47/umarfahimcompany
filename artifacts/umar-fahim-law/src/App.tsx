@@ -70,7 +70,6 @@ function App() {
           <div className="hero-image" role="img" aria-label="Exterior sign of Umar Fahim & Co. at its Melaka practice" style={{ backgroundImage: `url("${exteriorSign}")` }} />
           <div className="hero-shade" />
           <div className="container hero-content">
-            <p className="eyebrow hero-eyebrow fade-up"><span /> Clear counsel. Local perspective.</p>
             <h1 id="hero-title" className="serif fade-up delay-1">A steady hand<br />for <em>what matters.</em></h1>
             <p className="hero-copy fade-up delay-2">Umar Fahim &amp; Co. is a Melaka legal practice offering clear, professional guidance for individuals and businesses.</p>
             <a className="button button-gold fade-up delay-2" href="#practice">Explore our practice <ArrowRight size={16} /></a>
