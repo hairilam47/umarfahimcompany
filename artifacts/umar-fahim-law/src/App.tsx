@@ -74,7 +74,6 @@ function App() {
             <h1 id="hero-title" className="serif fade-up delay-1">A steady hand<br />for <em>what matters.</em></h1>
             <p className="hero-copy fade-up delay-2">Based in Melaka, Umar Fahim &amp; Co. provides clear legal guidance to individuals and businesses across Malaysia.</p>
             <a className="button button-gold fade-up delay-2" href="#practice">Explore our practice <ArrowRight size={16} /></a>
-            <a className="hero-scroll" href="#firm" aria-label="Scroll to learn about the firm"><ArrowDown size={17} /><span>Scroll to discover</span></a>
           </div>
           <div className="hero-index"><span>01</span> / 05</div>
         </section>
