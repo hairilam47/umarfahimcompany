@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowDown, ArrowRight, ArrowUpRight, Menu, Phone, Scale, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Menu, Phone, Scale, X } from 'lucide-react';
 import exteriorSign from '../../../attached_assets/0_34yvMRAyjMcbsgz8g37biIEUU1aMnvrt1n2UC8CEio4QzhfvKhlJYXc24WoX_1796480276789.jpg';
 import emblem from '../../../attached_assets/0_2djemrd9GSI8UwqyghPJY7CjljXI57WrTqMcULxOksn7nrEdCOt3NJveV3ZS_1796480278988.jpg';
 import courthousePartners from '../../../attached_assets/0aOPXPAEfRLkpwqr8o1dAAQiF8pFej2MJ7b87kCLKnarwwDgslQx5s5NUWIywv_1796487628212.png';
@@ -20,9 +20,30 @@ const areas = [
 ];
 
 const partners = [
-  { name: 'Umar Zulkarnain', role: 'Founding Partner', image: umarPortrait, alt: 'Portrait of Umar Zulkarnain, Founding Partner' },
-  { name: 'Muhammad Fahim', role: 'Managing Partner', image: fahimPortrait, alt: 'Portrait of Muhammad Fahim, Managing Partner' },
-  { name: 'Muhammad Amir Affendi', role: 'Partner', image: amirPortrait, alt: 'Portrait of Muhammad Amir Affendi, Partner' },
+  {
+    id: 'umar-zulkarnain',
+    name: 'Umar Zulkarnain',
+    role: 'Founding Partner',
+    image: umarPortrait,
+    alt: 'Portrait of Umar Zulkarnain, Founding Partner',
+    introduction: 'As founding partner, Umar Zulkarnain helps lead the firm’s legal practice from Ayer Keroh, Melaka.',
+  },
+  {
+    id: 'muhammad-fahim',
+    name: 'Muhammad Fahim',
+    role: 'Managing Partner',
+    image: fahimPortrait,
+    alt: 'Portrait of Muhammad Fahim, Managing Partner',
+    introduction: 'As managing partner, Muhammad Fahim helps lead the firm’s legal practice serving clients throughout Malaysia.',
+  },
+  {
+    id: 'muhammad-amir-affendi',
+    name: 'Muhammad Amir Affendi',
+    role: 'Partner',
+    image: amirPortrait,
+    alt: 'Portrait of Muhammad Amir Affendi, Partner',
+    introduction: 'As a partner, Muhammad Amir Affendi is part of the team providing legal services from the firm’s Ayer Keroh office.',
+  },
 ];
 
 function Brand({ inverse = false }: { inverse?: boolean }) {
@@ -146,26 +167,24 @@ function App() {
               </div>
               <p>Three partners at Umar Fahim &amp; Co., based in Ayer Keroh, Melaka.</p>
             </div>
-            <div className="partner-grid">
-              {partners.map((partner, index) => (
-                <article className={`partner-card partner-${index + 1}`} key={partner.name}>
-                  <div className="partner-photo">
-                    <img src={partner.image} alt={partner.alt} width="500" height="650" loading="lazy" />
-                    <span className="partner-count">0{index + 1}</span>
+            <div className="partner-profiles">
+              {partners.map((partner) => (
+                <section
+                  className="partner-profile"
+                  id={`partner-${partner.id}`}
+                  aria-labelledby={`${partner.id}-name`}
+                  key={partner.id}
+                >
+                  <div className="partner-profile-media">
+                    <img className="partner-profile-photo" src={partner.image} alt={partner.alt} width="500" height="650" loading="lazy" />
                   </div>
-                  <div className="partner-info">
-                    <div className="partner-copy">
-                      <h3 className="serif">{partner.name}</h3>
-                      <p>{partner.role}</p>
-                      <p className="partner-intro">
-                        {index === 0 && 'As founding partner, Umar Zulkarnain helps lead the firm’s legal practice from Ayer Keroh, Melaka.'}
-                        {index === 1 && 'As managing partner, Muhammad Fahim helps lead the firm’s legal practice serving clients throughout Malaysia.'}
-                        {index === 2 && 'As a partner, Muhammad Amir Affendi is part of the team providing legal services from the firm’s Ayer Keroh office.'}
-                      </p>
-                    </div>
+                  <div className="partner-profile-copy">
+                    <p className="partner-profile-role">{partner.role}</p>
+                    <h3 className="serif" id={`${partner.id}-name`}>{partner.name}</h3>
+                    <p className="partner-profile-bio">{partner.introduction}</p>
                     <span className="partner-location">Melaka, Malaysia</span>
                   </div>
-                </article>
+                </section>
               ))}
             </div>
           </div>

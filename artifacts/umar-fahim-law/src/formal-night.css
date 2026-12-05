@@ -136,19 +136,12 @@
 .site-shell .practice-footer > span { color: #aaa99f; }
 
 .site-shell .partners-section { background: #1b262d; }
-.site-shell .partner-photo { background: #25333a; }
-.site-shell .partner-photo::after {
-  content: "";
-  position: absolute;
-  inset: 55% 0 0;
-  pointer-events: none;
-  background: linear-gradient(0deg, rgba(13,20,25,.35), transparent);
-}
-.site-shell .partner-photo img { filter: saturate(.68) contrast(1.03); }
-.site-shell .partner-count { background: var(--night-brass-light); color: #151c20; }
-.site-shell .partner-info h3 { color: var(--night-paper); }
-.site-shell .partner-info p { color: var(--night-brass-light); }
-.site-shell .partner-info .partner-intro { color: #c0c0b8; }
+.site-shell .partner-profile { border-color: var(--night-rule); }
+.site-shell .partner-profile-media { background: #25333a; }
+.site-shell .partner-profile-photo { filter: saturate(.68) contrast(1.03); }
+.site-shell .partner-profile-role { color: var(--night-brass-light); }
+.site-shell .partner-profile-copy h3 { color: var(--night-paper); }
+.site-shell .partner-profile-bio { color: #c0c0b8; }
 .site-shell .partner-location { color: #a5aaa7; }
 
 .site-shell .office-section { background: var(--night-deep); }
