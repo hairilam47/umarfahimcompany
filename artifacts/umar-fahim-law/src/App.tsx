@@ -85,7 +85,18 @@ function App() {
       <a className="skip-link" href="#main">Skip to content</a>
       <div className="topline">
         <div className="container topline-inner">
-          <a href="tel:+6068526837" aria-label="Call Umar Fahim and Company at +60 6-852 6837"><Phone size={13} /> +60 6-852 6837</a>
+          <nav className="topline-actions" aria-label="Quick contact and social links">
+            <a href="tel:+6068526837" aria-label="Call Umar Fahim and Company at +60 6-852 6837"><Phone size={13} aria-hidden="true" /> +60 6-852 6837</a>
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="Message Umar Fahim & Co. on WhatsApp">
+              <MessageCircle size={13} aria-hidden="true" /> WhatsApp
+            </a>
+            <a className="topline-social-link" href={facebookUrl} target="_blank" rel="noopener noreferrer" aria-label="Umar Fahim & Co. on Facebook">
+              <Facebook size={14} aria-hidden="true" />
+            </a>
+            <a className="topline-social-link" href={instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Umar Fahim & Co. on Instagram">
+              <Instagram size={14} aria-hidden="true" />
+            </a>
+          </nav>
         </div>
       </div>
       <header className="site-header">

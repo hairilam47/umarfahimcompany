@@ -162,6 +162,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 .topline-inner { display: flex; justify-content: space-between; align-items: center; min-height: 35px; }
 .topline a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
 .topline a:hover { color: #d4b77f; }
+.topline-actions { display: flex; align-items: center; justify-content: flex-end; gap: 16px; margin-left: auto; }
+.topline .topline-social-link { width: 23px; height: 23px; justify-content: center; border: 1px solid rgba(226,218,199,.28); }
+.topline .topline-social-link:hover { border-color: #d4b77f; }
 .site-header { height: 82px; background: #f8f6f0; position: sticky; top: 0; z-index: 30; border-bottom: 1px solid rgba(32,42,55,.09); }
 .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 .brand-lockup { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; color: #273447; }
@@ -317,6 +320,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 @media (max-width: 650px) {
   .container { width: calc(100% - 40px); }
   .topline-inner { min-height: 32px; font-size: 9px; }
+  .topline-actions { gap: 10px; }
+  .topline .topline-social-link { width: 21px; height: 21px; }
   .site-header { height: 70px; }
   .brand-mark { width: 39px; height: 39px; }
   .brand-mark img { width: 33px; height: 28px; }
