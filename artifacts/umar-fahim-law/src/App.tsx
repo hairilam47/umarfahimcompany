@@ -38,7 +38,11 @@ const partners = [
     role: 'Managing Partner',
     image: fahimPortrait,
     alt: 'Portrait of Muhammad Fahim, Managing Partner',
-    introductions: ['As managing partner, Muhammad Fahim helps lead the firm’s legal practice serving clients throughout Malaysia.'],
+    introductions: [
+      'Managing Partner Muhammad Fahim steers Umar Fahim & Co with expertise in civil litigation, personal injury, and corporate matters. His client-first philosophy and track record of success have made the firm a go-to legal resource.',
+      'Muhammad Fahim holds a Bachelor’s degree from the International Islamic University of Malaysia. A seasoned litigator, he specializes in complex civil disputes, personal injury claims, and corporate legal advisory. Known for his strategic acumen in negotiation and litigation, Fahim has secured consistent favorable outcomes for clients, earning a reputation as a trusted advocate.',
+      'In addition to his legal practice, Muhammad Fahim oversees the intake of civil litigation cases for the firm, ensuring that each potential client receives thorough and compassionate evaluation. He is dedicated to understanding clients’ unique situations and guiding them through the legal process with clarity and support.',
+    ],
   },
   {
     id: 'muhammad-amir-affendi',
