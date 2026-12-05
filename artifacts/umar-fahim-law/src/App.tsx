@@ -48,7 +48,7 @@ function App() {
       <a className="skip-link" href="#main">Skip to content</a>
       <div className="topline">
         <div className="container topline-inner">
-          <span>A legal practice in Melaka</span>
+          <span>Melaka office · Serving all Malaysia</span>
           <a href="tel:+6068526837" aria-label="Call Umar Fahim and Company at +60 6-852 6837"><Phone size={13} /> +60 6-852 6837</a>
         </div>
       </div>
@@ -71,7 +71,7 @@ function App() {
           <div className="hero-shade" />
           <div className="container hero-content">
             <h1 id="hero-title" className="serif fade-up delay-1">A steady hand<br />for <em>what matters.</em></h1>
-            <p className="hero-copy fade-up delay-2">Umar Fahim &amp; Co. is a Melaka legal practice offering clear, professional guidance for individuals and businesses.</p>
+            <p className="hero-copy fade-up delay-2">Based in Melaka, Umar Fahim &amp; Co. provides clear legal guidance to individuals and businesses across Malaysia.</p>
             <a className="button button-gold fade-up delay-2" href="#practice">Explore our practice <ArrowRight size={16} /></a>
             <a className="hero-scroll" href="#firm" aria-label="Scroll to learn about the firm"><ArrowDown size={17} /><span>Scroll to discover</span></a>
           </div>
@@ -82,9 +82,9 @@ function App() {
           <div className="container intro-grid">
             <div className="section-label"><span>01</span><span className="label-rule" /> The firm</div>
             <div className="intro-body">
-              <h2 className="serif" id="firm-title">Rooted in Melaka.<br /><em>Focused on your next step.</em></h2>
+              <h2 className="serif" id="firm-title">Based in Melaka.<br /><em>Serving clients across Malaysia.</em></h2>
               <div className="intro-lower">
-                <p>Legal questions can feel complicated. We help make the path ahead clearer—with professional legal guidance for personal, property, commercial and dispute matters, from our office in Ayer Keroh.</p>
+                <p>Legal questions can feel complicated. From our office in Ayer Keroh, we help make the path ahead clearer with guidance throughout Malaysia on personal, property, commercial and dispute matters.</p>
                 <a className="text-link" href="#contact">Find our office <ArrowRight size={16} /></a>
               </div>
             </div>
@@ -103,7 +103,7 @@ function App() {
                 <div className="section-label"><span>02</span><span className="label-rule" /> Areas of practice</div>
                 <h2 className="serif" id="practice-title">Legal guidance,<br /><em>where you need it.</em></h2>
               </div>
-              <p className="section-intro">We advise across a range of legal matters for individuals and businesses in Melaka.</p>
+              <p className="section-intro">We advise individuals and businesses throughout Malaysia across a range of legal matters.</p>
             </div>
             <div className="practice-list">
               {areas.map((area, index) => (
@@ -140,7 +140,7 @@ function App() {
                       <p>{partner.role}</p>
                       <p className="partner-intro">
                         {index === 0 && 'As founding partner, Umar Zulkarnain helps lead the firm’s legal practice from Ayer Keroh, Melaka.'}
-                        {index === 1 && 'As managing partner, Muhammad Fahim helps lead the firm’s legal practice serving clients in Melaka.'}
+                        {index === 1 && 'As managing partner, Muhammad Fahim helps lead the firm’s legal practice serving clients throughout Malaysia.'}
                         {index === 2 && 'As a partner, Muhammad Amir Affendi is part of the team providing legal services from the firm’s Ayer Keroh office.'}
                       </p>
                     </div>

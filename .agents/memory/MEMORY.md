@@ -1,0 +1,1 @@
+- [Service area](service-area.md) — the office is in Melaka, while the firm serves clients throughout Malaysia.
