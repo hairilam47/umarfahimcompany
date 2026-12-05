@@ -1,0 +1,219 @@
+import { useState } from 'react';
+import { ArrowDown, ArrowRight, ArrowUpRight, Menu, Phone, Scale, X } from 'lucide-react';
+import exteriorSign from '../../../assets/umar-fahim-law/exterior-sign.jpg';
+import emblem from '../../../assets/umar-fahim-law/uf-emblem.jpg';
+import umarPortrait from '../../../assets/umar-fahim-law/umar.png';
+import fahimPortrait from '../../../assets/umar-fahim-law/fahim.jpg';
+import amirPortrait from '../../../assets/umar-fahim-law/amir.png';
+import './_group.css';
+import './formal-night.css';
+
+const address = 'No. 83-1, Jalan TU 41, Taman Tasik Utama, 75450 Ayer Keroh, Melaka, Malaysia';
+const mapUrl = 'https://www.google.com/maps/search/?api=1&query=No.+83-1%2C+Jalan+TU+41%2C+Taman+Tasik+Utama%2C+75450+Ayer+Keroh%2C+Melaka%2C+Malaysia';
+const areas = [
+  'Civil & Commercial Litigation',
+  'Criminal Litigation',
+  'Property & Real Estate Law (Conveyancing)',
+  'Contract Drafting & Agreements',
+  'Business & Corporate Law',
+  'Wills (Hibah), Trusts, & Estate Planning',
+  'Personal Injury',
+];
+
+const partners = [
+  { name: 'Umar Zulkarnain', role: 'Founding Partner', image: umarPortrait, alt: 'Portrait of Umar Zulkarnain, Founding Partner' },
+  { name: 'Muhammad Fahim', role: 'Managing Partner', image: fahimPortrait, alt: 'Portrait of Muhammad Fahim, Managing Partner' },
+  { name: 'Muhammad Amir Affendi', role: 'Partner', image: amirPortrait, alt: 'Portrait of Muhammad Amir Affendi, Partner' },
+];
+
+function Brand({ inverse = false }: { inverse?: boolean }) {
+  return (
+    <a href="#home" className={`brand-lockup ${inverse ? 'brand-inverse' : ''}`} aria-label="Umar Fahim & Co. home">
+      <span className="brand-mark"><img src={emblem} alt="" width="52" height="42" /></span>
+      <span className="brand-name">UMAR FAHIM <span>&amp; CO.</span><small>ADVOCATES &amp; SOLICITORS</small></span>
+    </a>
+  );
+}
+
+export function FormalNight() {
+  const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = () => setMenuOpen(false);
+  const navLinks = [
+    ['The firm', '#firm'],
+    ['Practice areas', '#practice'],
+    ['Our partners', '#partners'],
+    ['Contact', '#contact'],
+  ];
+
+  return (
+    <div className="site-shell">
+      <a className="skip-link" href="#main">Skip to content</a>
+      <div className="topline">
+        <div className="container topline-inner">
+          <span>A legal practice in Melaka</span>
+          <a href="tel:+6068526837" aria-label="Call Umar Fahim and Company at +60 6-852 6837"><Phone size={13} /> +60 6-852 6837</a>
+        </div>
+      </div>
+      <header className="site-header">
+        <div className="container header-inner">
+          <Brand />
+          <button className="menu-toggle" type="button" aria-expanded={menuOpen} aria-controls="primary-navigation" aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'} onClick={() => setMenuOpen(!menuOpen)}>
+            {menuOpen ? <X size={22} /> : <Menu size={22} />}
+          </button>
+          <nav id="primary-navigation" className={`main-nav ${menuOpen ? 'is-open' : ''}`} aria-label="Main navigation">
+            {navLinks.map(([label, href]) => <a className="nav-link" href={href} key={href} onClick={closeMenu}>{label}</a>)}
+            <a className="nav-cta" href="#contact" onClick={closeMenu}>Speak with us <ArrowUpRight size={15} /></a>
+          </nav>
+        </div>
+      </header>
+
+      <main id="main">
+        <section className="hero" id="home" aria-labelledby="hero-title">
+          <div className="hero-image" role="img" aria-label="Exterior sign of Umar Fahim & Co. at its Melaka practice" style={{ backgroundImage: `url("${exteriorSign}")` }} />
+          <div className="hero-shade" />
+          <div className="container hero-content">
+            <p className="eyebrow hero-eyebrow fade-up"><span /> Clear counsel. Local perspective.</p>
+            <h1 id="hero-title" className="serif fade-up delay-1">A steady hand<br />for <em>what matters.</em></h1>
+            <p className="hero-copy fade-up delay-2">Umar Fahim &amp; Co. is a Melaka legal practice offering clear, professional guidance for individuals and businesses.</p>
+            <a className="button button-gold fade-up delay-2" href="#practice">Explore our practice <ArrowRight size={16} /></a>
+            <a className="hero-scroll" href="#firm" aria-label="Scroll to learn about the firm"><ArrowDown size={17} /><span>Scroll to discover</span></a>
+          </div>
+          <div className="hero-index"><span>01</span> / 04</div>
+        </section>
+
+        <section className="intro-section section-pad" id="firm" aria-labelledby="firm-title">
+          <div className="container intro-grid">
+            <div className="section-label"><span>01</span><span className="label-rule" /> The firm</div>
+            <div className="intro-body">
+              <h2 className="serif" id="firm-title">Rooted in Melaka.<br /><em>Focused on your next step.</em></h2>
+              <div className="intro-lower">
+                <p>Legal questions can feel complicated. We help make the path ahead clearer—with professional legal guidance for personal, property, commercial and dispute matters, from our office in Ayer Keroh.</p>
+                <a className="text-link" href="#contact">Find our office <ArrowRight size={16} /></a>
+              </div>
+            </div>
+            <div className="intro-aside">
+              <Scale size={30} strokeWidth={1.1} />
+              <p>Umar Fahim &amp; Co.</p>
+              <span>Advocates &amp; Solicitors<br />Melaka, Malaysia</span>
+            </div>
+          </div>
+        </section>
+
+        <section className="practice-section section-pad" id="practice" aria-labelledby="practice-title">
+          <div className="container">
+            <div className="section-head">
+              <div>
+                <div className="section-label"><span>02</span><span className="label-rule" /> Areas of practice</div>
+                <h2 className="serif" id="practice-title">Legal guidance,<br /><em>where you need it.</em></h2>
+              </div>
+              <p className="section-intro">We advise across a range of legal matters for individuals and businesses in Melaka.</p>
+            </div>
+            <div className="practice-list">
+              {areas.map((area, index) => (
+                <a className="practice-row" href="#contact" key={area}>
+                  <span className="practice-number">0{index + 1}</span>
+                  <h3>{area}</h3>
+                  <span className="practice-arrow" aria-label={`Ask us about ${area}`}><ArrowUpRight size={19} /></span>
+                </a>
+              ))}
+            </div>
+            <div className="practice-footer"><span>Seven areas. One point of contact.</span><a href="#contact" className="text-link">Talk through your matter <ArrowRight size={16} /></a></div>
+          </div>
+        </section>
+
+        <section className="partners-section section-pad" id="partners" aria-labelledby="partners-title">
+          <div className="container">
+            <div className="partners-heading">
+              <div>
+                <div className="section-label"><span>03</span><span className="label-rule" /> The people</div>
+                <h2 className="serif" id="partners-title">Meet the <em>partners.</em></h2>
+              </div>
+              <p>Three partners at Umar Fahim &amp; Co., based in Ayer Keroh, Melaka.</p>
+            </div>
+            <div className="partner-grid">
+              {partners.map((partner, index) => (
+                <article className={`partner-card partner-${index + 1}`} key={partner.name}>
+                  <div className="partner-photo">
+                    <img src={partner.image} alt={partner.alt} width="500" height="650" />
+                    <span className="partner-count">0{index + 1}</span>
+                  </div>
+                  <div className="partner-info">
+                    <div className="partner-copy">
+                      <h3 className="serif">{partner.name}</h3>
+                      <p>{partner.role}</p>
+                      <p className="partner-intro">
+                        {index === 0 && 'As founding partner, Umar Zulkarnain helps lead the firm’s legal practice from Ayer Keroh, Melaka.'}
+                        {index === 1 && 'As managing partner, Muhammad Fahim helps lead the firm’s legal practice serving clients in Melaka.'}
+                        {index === 2 && 'As a partner, Muhammad Amir Affendi is part of the team providing legal services from the firm’s Ayer Keroh office.'}
+                      </p>
+                    </div>
+                    <span className="partner-location">Melaka, Malaysia</span>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="office-section" aria-label="Our office in Melaka">
+          <div className="office-image" style={{ backgroundImage: `url("${exteriorSign}")` }} role="img" aria-label="The Umar Fahim & Co. exterior sign" />
+          <div className="office-copy">
+            <span className="office-kicker">A local practice</span>
+            <p className="serif">Here in<br /><em>Ayer Keroh.</em></p>
+            <a href={mapUrl} target="_blank" rel="noreferrer">See our location <ArrowUpRight size={15} /></a>
+          </div>
+          <div className="office-caption">Taman Tasik Utama · Melaka</div>
+        </section>
+
+        <section className="contact-section section-pad" id="contact" aria-labelledby="contact-title">
+          <div className="container contact-grid">
+            <div className="contact-lead">
+              <div className="section-label"><span>04</span><span className="label-rule" /> Get in touch</div>
+              <h2 className="serif" id="contact-title">Start with<br /><em>a conversation.</em></h2>
+              <p>Contact our office in Melaka to discuss where to begin.</p>
+              <a className="button button-dark" href="tel:+6068526837"><Phone size={16} /> Call our office <ArrowUpRight size={15} /></a>
+            </div>
+            <div className="contact-details">
+              <div className="contact-detail">
+                <span className="detail-index">01 / PHONE</span>
+                <a href="tel:+6068526837" className="detail-main">+60 6-852 6837 <ArrowUpRight size={16} /></a>
+              </div>
+              <div className="contact-detail">
+                <span className="detail-index">02 / OFFICE</span>
+                <a href={mapUrl} target="_blank" rel="noreferrer" className="address-link"><span>{address}</span><ArrowUpRight size={16} /></a>
+              </div>
+              <div className="map-card">
+                <span className="map-lines" aria-hidden="true" />
+                <span className="map-pin"><span /></span>
+                <span className="map-label">Umar Fahim &amp; Co.</span>
+                <a href={mapUrl} target="_blank" rel="noreferrer" aria-label="Open directions to Umar Fahim & Co. in Google Maps">Open in Google Maps <ArrowUpRight size={14} /></a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer className="site-footer">
+        <div className="container footer-main">
+          <div><Brand inverse /><p className="footer-location">Ayer Keroh, Melaka<br />Malaysia</p></div>
+          <div className="footer-nav">
+            <span>Explore</span>
+            <a href="#firm">The firm</a><a href="#practice">Practice areas</a><a href="#partners">Our partners</a>
+          </div>
+          <div className="footer-nav">
+            <span>Contact</span>
+            <a href="tel:+6068526837">+60 6-852 6837</a>
+            <a href={mapUrl} target="_blank" rel="noreferrer">Visit our office <ArrowUpRight size={13} /></a>
+          </div>
+          <a className="back-top" href="#home">Back to top <ArrowUpRight size={16} /></a>
+        </div>
+        <div className="container footer-bottom">
+          <span>© {new Date().getFullYear()} Umar Fahim &amp; Co.</span>
+          <p>This website provides general information only and does not constitute legal advice.</p>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+export default FormalNight;
