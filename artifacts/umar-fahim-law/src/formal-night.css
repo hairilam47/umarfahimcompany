@@ -91,6 +91,44 @@
 .site-shell .intro-aside p { color: var(--night-paper); }
 .site-shell .intro-aside span { color: #aaa99f; }
 
+.site-shell .solutions-section { background: #131c22; }
+.site-shell .solutions-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: clamp(48px, 7vw, 96px);
+}
+.site-shell .solutions-media {
+  height: clamp(460px, 48vw, 620px);
+  overflow: hidden;
+  border: 1px solid var(--night-rule);
+  background: var(--night-panel);
+}
+.site-shell .solutions-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  filter: saturate(.88);
+}
+.site-shell .solutions-copy h2 {
+  margin: 28px 0 24px;
+  color: var(--night-paper);
+  font-size: clamp(42px, 5.1vw, 68px);
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -.045em;
+}
+.site-shell .solutions-copy h2 em { color: var(--night-brass-light); }
+.site-shell .solutions-copy > p {
+  max-width: 620px;
+  margin: 0;
+  color: #c0c0b8;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
 .site-shell .practice-section { background: #111a20; }
 .site-shell .practice-list { border-color: var(--night-rule); }
 .site-shell .practice-row { color: var(--night-paper); border-color: var(--night-rule); }
@@ -171,6 +209,8 @@
 @media (max-width: 900px) {
   .site-shell .hero-image { left: 28%; }
   .site-shell .hero-shade { background: linear-gradient(90deg, var(--night-deep) 0%, rgba(13,20,25,.95) 30%, rgba(13,20,25,.72) 72%, rgba(13,20,25,.34)); }
+  .site-shell .solutions-grid { gap: 36px; }
+  .site-shell .solutions-media { height: 520px; }
 }
 @media (max-width: 650px) {
   .site-shell .main-nav { background: #141e24; border-color: var(--night-rule); box-shadow: 0 14px 24px rgba(0,0,0,.24); }
@@ -179,6 +219,10 @@
   .site-shell .hero-image { inset: 0; background-position: 57% center; opacity: .82; }
   .site-shell .hero-shade { background: linear-gradient(90deg, rgba(13,20,25,.95), rgba(13,20,25,.72)), linear-gradient(0deg, rgba(13,20,25,.72), transparent); }
   .site-shell .office-section::before { background: linear-gradient(90deg, rgba(13,20,25,.96), rgba(13,20,25,.67)), linear-gradient(0deg, rgba(13,20,25,.45), transparent); }
+  .site-shell .solutions-grid { display: flex; flex-direction: column; align-items: stretch; gap: 36px; }
+  .site-shell .solutions-media { height: min(126vw, 520px); min-height: 400px; }
+  .site-shell .solutions-copy h2 { margin-top: 24px; font-size: clamp(38px, 10vw, 52px); }
+  .site-shell .solutions-copy > p { font-size: 13px; }
 }
 
 /* Preserve the supplied white-on-black logo instead of recoloring it as a brass tile. */

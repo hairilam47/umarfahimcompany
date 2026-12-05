@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ArrowDown, ArrowRight, ArrowUpRight, Menu, Phone, Scale, X } from 'lucide-react';
 import exteriorSign from '../../../attached_assets/0_34yvMRAyjMcbsgz8g37biIEUU1aMnvrt1n2UC8CEio4QzhfvKhlJYXc24WoX_1796480276789.jpg';
 import emblem from '../../../attached_assets/0_2djemrd9GSI8UwqyghPJY7CjljXI57WrTqMcULxOksn7nrEdCOt3NJveV3ZS_1796480278988.jpg';
+import courthousePartners from '../../../attached_assets/0aOPXPAEfRLkpwqr8o1dAAQiF8pFej2MJ7b87kCLKnarwwDgslQx5s5NUWIywv_1796487628212.png';
 import umarPortrait from '../../../attached_assets/0_15gcA843JsNYOPdv8oLGBRfsEEbJozs8osY5CsU8bxCIGckd3S7tLMMHkitE_1796480319226.png';
 import fahimPortrait from '../../../attached_assets/1_15y0gnykG5aUrKIEsOhASfzqnOHX6EKC0fWdpAkgLVatsi2O0SquurZe1of9_1796480319235.jpg';
 import amirPortrait from '../../../attached_assets/2_28XTA6wZeoMQRR4rX39TCnzxJovmGrCTX6MlsMsnd1H7UesPxEKfysKDZy5t_1796480319235.png';
@@ -75,7 +76,7 @@ function App() {
             <a className="button button-gold fade-up delay-2" href="#practice">Explore our practice <ArrowRight size={16} /></a>
             <a className="hero-scroll" href="#firm" aria-label="Scroll to learn about the firm"><ArrowDown size={17} /><span>Scroll to discover</span></a>
           </div>
-          <div className="hero-index"><span>01</span> / 04</div>
+          <div className="hero-index"><span>01</span> / 05</div>
         </section>
 
         <section className="intro-section section-pad" id="firm" aria-labelledby="firm-title">
@@ -96,11 +97,31 @@ function App() {
           </div>
         </section>
 
+        <section className="solutions-section section-pad" id="solutions" aria-labelledby="solutions-title">
+          <div className="container solutions-grid">
+            <div className="solutions-media">
+              <img
+                className="solutions-photo"
+                src={courthousePartners}
+                alt="Two people in legal attire outside Kompleks Mahkamah Melaka"
+                width="818"
+                height="1080"
+                loading="lazy"
+              />
+            </div>
+            <div className="solutions-copy">
+              <div className="section-label"><span>02</span><span className="label-rule" /> What we deliver</div>
+              <h2 className="serif" id="solutions-title">Expert Individual &amp; Corporate <em>Legal Solutions</em></h2>
+              <p>At Umar Fahim &amp; Co., we pride ourselves on being a trusted and reliable legal partner for individuals, businesses, and financial institutions in our community. With deep roots in the local area, we understand the unique challenges and needs of our clients, and we are committed to delivering personalized, results-driven legal solutions. Whether you’re a local startup or a multinational corporation, Umar Fahim &amp; Co. is here to support your legal needs with professionalism and expertise.</p>
+            </div>
+          </div>
+        </section>
+
         <section className="practice-section section-pad" id="practice" aria-labelledby="practice-title">
           <div className="container">
             <div className="section-head">
               <div>
-                <div className="section-label"><span>02</span><span className="label-rule" /> Areas of practice</div>
+                <div className="section-label"><span>03</span><span className="label-rule" /> Areas of practice</div>
                 <h2 className="serif" id="practice-title">Legal guidance,<br /><em>where you need it.</em></h2>
               </div>
               <p className="section-intro">We advise individuals and businesses throughout Malaysia across a range of legal matters.</p>
@@ -122,7 +143,7 @@ function App() {
           <div className="container">
             <div className="partners-heading">
               <div>
-                <div className="section-label"><span>03</span><span className="label-rule" /> The people</div>
+                <div className="section-label"><span>04</span><span className="label-rule" /> The people</div>
                 <h2 className="serif" id="partners-title">Meet Your <em>Legal Expert</em></h2>
               </div>
               <p>Three partners at Umar Fahim &amp; Co., based in Ayer Keroh, Melaka.</p>
@@ -165,7 +186,7 @@ function App() {
         <section className="contact-section section-pad" id="contact" aria-labelledby="contact-title">
           <div className="container contact-grid">
             <div className="contact-lead">
-              <div className="section-label"><span>04</span><span className="label-rule" /> Get in touch</div>
+              <div className="section-label"><span>05</span><span className="label-rule" /> Get in touch</div>
               <h2 className="serif" id="contact-title">Start with<br /><em>a conversation.</em></h2>
               <p>Contact our office in Melaka to discuss where to begin.</p>
               <a className="button button-dark" href="tel:+6068526837"><Phone size={16} /> Call our office <ArrowUpRight size={15} /></a>
