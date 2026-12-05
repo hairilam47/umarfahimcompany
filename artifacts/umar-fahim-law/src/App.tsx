@@ -165,7 +165,6 @@ function App() {
                 <div className="section-label"><span className="label-rule" /> The people</div>
                 <h2 className="serif" id="partners-title">Meet Your <em>Legal Expert</em></h2>
               </div>
-              <p>Three partners at Umar Fahim &amp; Co., based in Ayer Keroh, Melaka.</p>
             </div>
             <div className="partner-profiles">
               {partners.map((partner) => (
