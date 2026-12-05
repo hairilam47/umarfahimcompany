@@ -180,3 +180,19 @@
   .site-shell .hero-shade { background: linear-gradient(90deg, rgba(13,20,25,.95), rgba(13,20,25,.72)), linear-gradient(0deg, rgba(13,20,25,.72), transparent); }
   .site-shell .office-section::before { background: linear-gradient(90deg, rgba(13,20,25,.96), rgba(13,20,25,.67)), linear-gradient(0deg, rgba(13,20,25,.45), transparent); }
 }
+
+/* Preserve the supplied white-on-black logo instead of recoloring it as a brass tile. */
+.site-shell .brand-mark,
+.site-shell .brand-inverse .brand-mark {
+  width: 52px;
+  height: 42px;
+  background: transparent;
+}
+.site-shell .brand-mark img,
+.site-shell .brand-inverse .brand-mark img {
+  width: 52px;
+  height: 42px;
+  object-fit: contain;
+  filter: none;
+  mix-blend-mode: normal;
+}
