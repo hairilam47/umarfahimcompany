@@ -26,7 +26,11 @@ const partners = [
     role: 'Founding Partner',
     image: umarPortrait,
     alt: 'Portrait of Umar Zulkarnain, Founding Partner',
-    introduction: 'As founding partner, Umar Zulkarnain helps lead the firm’s legal practice from Ayer Keroh, Melaka.',
+    introductions: [
+      'He started the firm in June 2022. Umar Hakeem bin Zulkarnain has quickly established himself as a dedicated and effective advocate for clients, specialising in criminal and civil litigation. His commitment to providing personalised, high-quality legal services has made a significant impact on both his clients and the firm.',
+      'Umar earned his LL.B. degree from the International Islamic University of Malaysia. In a short time, he has successfully handled a diverse range of legal matters, including criminal litigation and high-value civil suits, demonstrating a keen understanding of the law and a commitment to achieving favorable outcomes.',
+      'Umar is deeply committed to making a positive impact in the local community. He believes that legal professionals have a responsibility to contribute to society beyond the courtroom. Umar dedicates a significant portion of his time to providing pro bono legal services to individuals and families in need. By offering free legal assistance, he helps ensure that everyone has access to justice, regardless of their financial situation.',
+    ],
   },
   {
     id: 'muhammad-fahim',
@@ -34,7 +38,7 @@ const partners = [
     role: 'Managing Partner',
     image: fahimPortrait,
     alt: 'Portrait of Muhammad Fahim, Managing Partner',
-    introduction: 'As managing partner, Muhammad Fahim helps lead the firm’s legal practice serving clients throughout Malaysia.',
+    introductions: ['As managing partner, Muhammad Fahim helps lead the firm’s legal practice serving clients throughout Malaysia.'],
   },
   {
     id: 'muhammad-amir-affendi',
@@ -42,7 +46,7 @@ const partners = [
     role: 'Partner',
     image: amirPortrait,
     alt: 'Portrait of Muhammad Amir Affendi, Partner',
-    introduction: 'As a partner, Muhammad Amir Affendi is part of the team providing legal services from the firm’s Ayer Keroh office.',
+    introductions: ['As a partner, Muhammad Amir Affendi is part of the team providing legal services from the firm’s Ayer Keroh office.'],
   },
 ];
 
@@ -180,7 +184,9 @@ function App() {
                   <div className="partner-profile-copy">
                     <p className="partner-profile-role">{partner.role}</p>
                     <h3 className="serif" id={`${partner.id}-name`}>{partner.name}</h3>
-                    <p className="partner-profile-bio">{partner.introduction}</p>
+                    {partner.introductions.map((paragraph, index) => (
+                      <p className="partner-profile-bio" key={`${partner.id}-bio-${index}`}>{paragraph}</p>
+                    ))}
                     <span className="partner-location">Melaka, Malaysia</span>
                   </div>
                 </section>
