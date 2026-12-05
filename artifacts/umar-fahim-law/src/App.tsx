@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import { ArrowRight, ArrowUpRight, Facebook, Instagram, Menu, MessageCircle, Phone, Scale, X } from 'lucide-react';
-import exteriorSign from '../../../attached_assets/0_34yvMRAyjMcbsgz8g37biIEUU1aMnvrt1n2UC8CEio4QzhfvKhlJYXc24WoX_1796480276789.jpg';
-import emblem from '../../../attached_assets/0_2djemrd9GSI8UwqyghPJY7CjljXI57WrTqMcULxOksn7nrEdCOt3NJveV3ZS_1796480278988.jpg';
-import courthousePartners from '../../../attached_assets/0aOPXPAEfRLkpwqr8o1dAAQiF8pFej2MJ7b87kCLKnarwwDgslQx5s5NUWIywv_1796487628212.png';
-import umarPortrait from '../../../attached_assets/0_15gcA843JsNYOPdv8oLGBRfsEEbJozs8osY5CsU8bxCIGckd3S7tLMMHkitE_1796480319226.png';
-import fahimPortrait from '../../../attached_assets/1_15y0gnykG5aUrKIEsOhASfzqnOHX6EKC0fWdpAkgLVatsi2O0SquurZe1of9_1796480319235.jpg';
-import amirPortrait from '../../../attached_assets/2_28XTA6wZeoMQRR4rX39TCnzxJovmGrCTX6MlsMsnd1H7UesPxEKfysKDZy5t_1796480319235.png';
+import exteriorSign from './assets/firm-exterior.jpg';
+import emblem from './assets/firm-emblem.jpg';
+import courthousePartners from './assets/courthouse-partners.png';
+import umarPortrait from './assets/umar-portrait.png';
+import fahimPortrait from './assets/fahim-portrait.jpg';
+import amirPortrait from './assets/amir-portrait.png';
 
 const address = 'No. 83-1, Jalan TU 41, Taman Tasik Utama, 75450 Ayer Keroh, Melaka, Malaysia';
 const mapUrl = 'https://www.google.com/maps/search/?api=1&query=No.+83-1%2C+Jalan+TU+41%2C+Taman+Tasik+Utama%2C+75450+Ayer+Keroh%2C+Melaka%2C+Malaysia';

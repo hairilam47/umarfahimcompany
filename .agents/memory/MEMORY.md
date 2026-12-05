@@ -1,1 +1,2 @@
 - [Service area](service-area.md) — the office is in Melaka, while the firm serves clients throughout Malaysia.
+- [Vercel image assets](vercel-image-assets.md) — keep deploy-required images inside the website package; root `attached_assets` files are excluded from Git.
