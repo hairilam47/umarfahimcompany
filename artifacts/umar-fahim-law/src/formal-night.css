@@ -142,7 +142,6 @@
 .site-shell .partner-profile-role { color: var(--night-brass-light); }
 .site-shell .partner-profile-copy h3 { color: var(--night-paper); }
 .site-shell .partner-profile-bio { color: #c0c0b8; }
-.site-shell .partner-location { color: #a5aaa7; }
 
 .site-shell .office-section { background: var(--night-deep); }
 .site-shell .office-image { filter: saturate(.38) brightness(.66); }

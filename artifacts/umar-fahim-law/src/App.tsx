@@ -198,7 +198,6 @@ function App() {
                     {partner.introductions.map((paragraph, index) => (
                       <p className="partner-profile-bio" key={`${partner.id}-bio-${index}`}>{paragraph}</p>
                     ))}
-                    <span className="partner-location">Melaka, Malaysia</span>
                   </div>
                 </section>
               ))}
