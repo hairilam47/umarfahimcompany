@@ -257,8 +257,11 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(50px, 12vw, 155px); }
 .contact-lead h2 { margin-top: 33px; }
 .contact-lead > p { font-size: 13px; color: #686962; line-height: 1.8; margin: 21px 0 28px; }
+.contact-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
 .button-dark { color: #f8f6f0; background: #263345; }
 .button-dark:hover { background: #39495e; }
+.button-whatsapp { color: #18432e; background: #e3eee4; border: 1px solid #8aaa90; }
+.button-whatsapp:hover { color: #123622; background: #d2e5d5; }
 .contact-details { padding-top: 44px; }
 .contact-detail { padding: 20px 0 25px; border-bottom: 1px solid #c9c2b4; }
 .detail-index { display: block; font-size: 9px; letter-spacing: .15em; color: #8d8064; margin-bottom: 15px; }
@@ -283,6 +286,16 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 .footer-nav a, .back-top { text-decoration: none; color: #e2dfd8; font-size: 11px; }
 .footer-nav a { display: inline-flex; gap: 6px; align-items: center; }
 .footer-nav a:hover, .back-top:hover { color: #d2b77e; }
+.footer-nav .footer-social-heading { margin-top: 7px; }
+.footer-social-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.footer-nav .footer-social-button {
+  border: 1px solid rgba(226,218,199,.3);
+  padding: 7px 9px;
+  gap: 7px;
+  font-size: 10px;
+  transition: color .2s ease, border-color .2s ease;
+}
+.footer-nav .footer-social-button:hover { border-color: #d2b77e; }
 .back-top { display: inline-flex; align-items: center; gap: 10px; }
 .footer-bottom { border-top: 1px solid #45505d; padding-top: 16px; display: flex; justify-content: space-between; gap: 20px; color: #b9b9b4; font-size: 9px; letter-spacing: .03em; }
 .footer-bottom p { margin: 0; text-align: right; }
@@ -358,6 +371,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
   .office-caption { right: 20px; bottom: 22px; font-size: 8px; }
   .contact-grid { display: block; }
   .contact-lead h2 { margin-top: 29px; }
+  .contact-actions { align-items: flex-start; flex-direction: column; }
   .contact-details { padding-top: 45px; }
   .detail-main { font-size: 19px; }
   .address-link { font-size: 12px; }

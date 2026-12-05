@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ArrowRight, ArrowUpRight, Menu, Phone, Scale, X } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, Facebook, Instagram, Menu, MessageCircle, Phone, Scale, X } from 'lucide-react';
 import exteriorSign from '../../../attached_assets/0_34yvMRAyjMcbsgz8g37biIEUU1aMnvrt1n2UC8CEio4QzhfvKhlJYXc24WoX_1796480276789.jpg';
 import emblem from '../../../attached_assets/0_2djemrd9GSI8UwqyghPJY7CjljXI57WrTqMcULxOksn7nrEdCOt3NJveV3ZS_1796480278988.jpg';
 import courthousePartners from '../../../attached_assets/0aOPXPAEfRLkpwqr8o1dAAQiF8pFej2MJ7b87kCLKnarwwDgslQx5s5NUWIywv_1796487628212.png';
@@ -9,6 +9,9 @@ import amirPortrait from '../../../attached_assets/2_28XTA6wZeoMQRR4rX39TCnzxJov
 
 const address = 'No. 83-1, Jalan TU 41, Taman Tasik Utama, 75450 Ayer Keroh, Melaka, Malaysia';
 const mapUrl = 'https://www.google.com/maps/search/?api=1&query=No.+83-1%2C+Jalan+TU+41%2C+Taman+Tasik+Utama%2C+75450+Ayer+Keroh%2C+Melaka%2C+Malaysia';
+const whatsappUrl = 'https://api.whatsapp.com/send?phone=60105135543&text=Hi%20Tetuan%20Umar%20Fahim%20%26%20CO%20here%20we%20will%20reply%20as%20soon%20as%20possible%20';
+const facebookUrl = 'https://facebook.com/ufclegal';
+const instagramUrl = 'https://instagram.com/umarfahimco';
 const areas = [
   'Civil & Commercial Litigation',
   'Criminal Litigation',
@@ -219,7 +222,12 @@ function App() {
               <div className="section-label"><span className="label-rule" /> Get in touch</div>
               <h2 className="serif" id="contact-title">Start with<br /><em>a conversation.</em></h2>
               <p>Contact our office in Melaka to discuss where to begin.</p>
-              <a className="button button-dark" href="tel:+6068526837"><Phone size={16} /> Call our office <ArrowUpRight size={15} /></a>
+              <div className="contact-actions">
+                <a className="button button-dark" href="tel:+6068526837"><Phone size={16} /> Call our office <ArrowUpRight size={15} /></a>
+                <a className="button button-whatsapp" href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                  <MessageCircle size={17} aria-hidden="true" /> Message us on WhatsApp <ArrowUpRight size={15} aria-hidden="true" />
+                </a>
+              </div>
             </div>
             <div className="contact-details">
               <div className="contact-detail">
@@ -252,6 +260,15 @@ function App() {
             <span>Contact</span>
             <a href="tel:+6068526837">+60 6-852 6837</a>
             <a href={mapUrl} target="_blank" rel="noreferrer">Visit our office <ArrowUpRight size={13} /></a>
+            <span className="footer-social-heading">Follow us</span>
+            <div className="footer-social-buttons" role="group" aria-label="Social media links">
+              <a className="footer-social-button" href={facebookUrl} target="_blank" rel="noopener noreferrer">
+                <Facebook size={14} aria-hidden="true" /> Facebook
+              </a>
+              <a className="footer-social-button" href={instagramUrl} target="_blank" rel="noopener noreferrer">
+                <Instagram size={14} aria-hidden="true" /> Instagram
+              </a>
+            </div>
           </div>
           <a className="back-top" href="#home">Back to top <ArrowUpRight size={16} /></a>
         </div>

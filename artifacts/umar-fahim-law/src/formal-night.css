@@ -161,6 +161,8 @@
 .site-shell .contact-lead > p { color: #555851; }
 .site-shell .button-dark { background: #172128; color: var(--night-paper); }
 .site-shell .button-dark:hover { background: #29373e; }
+.site-shell .button-whatsapp { background: #e3eee4; border-color: #8aaa90; color: #18432e; }
+.site-shell .button-whatsapp:hover { background: #d2e5d5; color: #123622; }
 .site-shell .contact-detail { border-color: rgba(23,33,40,.2); }
 .site-shell .detail-index { color: #88734d; }
 .site-shell .detail-main,
