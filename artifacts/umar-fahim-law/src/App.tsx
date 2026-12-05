@@ -85,7 +85,6 @@ function App() {
       <a className="skip-link" href="#main">Skip to content</a>
       <div className="topline">
         <div className="container topline-inner">
-          <span>Melaka office · Serving all Malaysia</span>
           <a href="tel:+6068526837" aria-label="Call Umar Fahim and Company at +60 6-852 6837"><Phone size={13} /> +60 6-852 6837</a>
         </div>
       </div>
