@@ -50,7 +50,11 @@ const partners = [
     role: 'Partner',
     image: amirPortrait,
     alt: 'Portrait of Muhammad Amir Affendi, Partner',
-    introductions: ['As a partner, Muhammad Amir Affendi is part of the team providing legal services from the firm’s Ayer Keroh office.'],
+    introductions: [
+      'As a Partner at Umar Fahim & Co, Amir Affendi is a distinguished legal professional with a double degree in Law (L.L.B Hons) and Shariah Law (L.L.B S Hons) from the prestigious International Islamic University Malaysia. With three years of practical experience, Amir has cultivated a versatile legal practice, specialising in conveyancing, corporate matters, inheritance, and general litigation.',
+      'In his conveyancing practice, Amir expertly handles sale and purchase agreements, business and housing loans, and deeds of gift, offering comprehensive support to ensure seamless and efficient transactions. His in-depth understanding of the legal and procedural aspects allows him to deliver exceptional value to clients, ensuring that every deal is carried out with precision and care.',
+      'Amir Affendi is equally adept in corporate legal matters, providing strategic advice on business transactions and corporate governance. His expertise extends to inheritance law, where he assists clients in managing estate planning and probate matters with sensitivity and professionalism.',
+    ],
   },
 ];
 
